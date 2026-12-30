@@ -1,3 +1,0 @@
-SIL OPEN FONT LICENSE Version 1.1 - Barlow Font Family
-Copyright (c) 2017, Jeremy Tribby (jeremy@tribby.org)
-Licensed under the SIL Open Font License, Version 1.1 (https://scripts.sil.org/OFL).
