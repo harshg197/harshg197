@@ -1,0 +1,3 @@
+SIL OPEN FONT LICENSE Version 1.1 - IBM Plex Font Family
+Copyright (c) 2017 IBM Corp.
+Licensed under the SIL Open Font License, Version 1.1 (https://scripts.sil.org/OFL).
