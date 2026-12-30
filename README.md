@@ -20,7 +20,7 @@
 
 
 ### Direct Links
-[Email](mailto:harshdesai.hd4@gmail.com) · [LinkedIn](https://linkedin.com/in/harsh-desai-45931816b)
+[Email](mailto:harshdesai.hd4@gmail.com) · [LinkedIn](https://linkedin.com/in/harsh-desai-45931816b) · [WebsitePortfolio](https://harsh-desai-k9m2.vercel.app/#expertise)
 
 <sub>HARSH DESAI • Performance Marketing & Lead Generation Specialist • Bangalore, Karnataka</sub>
 
