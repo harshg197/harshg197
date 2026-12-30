@@ -1,73 +1,66 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Things I Have Built">
-  <defs>
-    <linearGradient id="btBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.7"/>
-    </linearGradient>
-  </defs>
-  <style>
-    .disp { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
-    .mono { font-family: 'IBM Plex Mono', monospace; }
-    .float-0 { animation: fl 5s ease-in-out infinite; }
-    .float-1 { animation: fl 5.6s ease-in-out infinite 0.5s; }
-    .float-2 { animation: fl 6.2s ease-in-out infinite 1s; }
-    @keyframes fl { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-  </style>
-  <rect width="1200" height="720" rx="22" fill="#070b16"/>
-  <text x="56" y="62" class="mono" font-size="13" fill="#ff354f" letter-spacing="3">04 / THINGS I'VE BUILT &amp; DELIVERED</text>
-  <text x="56" y="124" class="disp" font-size="52" font-weight="800" fill="#ffffff" letter-spacing="1.2">SELECTED ACCOMPLISHMENTS</text>
-  
-    <g transform="translate(56, 188)" class="float-0">
-      <rect width="344" height="462" rx="18" fill="#0d1528" fill-opacity="0.9" stroke="#247bff" stroke-opacity="0.45" stroke-width="1.3"/>
-      <rect x="24" y="26" width="112" height="28" rx="7" fill="#247bff" fill-opacity="0.16"/>
-      <text x="80" y="45" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#247bff" letter-spacing="1.5">CAMPAIGN</text>
-      <text x="320" y="48" text-anchor="end" class="disp" font-size="30" font-weight="800" fill="#334155">01</text>
-      <text x="24" y="128" class="disp" font-size="34" font-weight="800" fill="#ffffff">McDonald&apos;s India St…</text>
-      <foreignObject x="24" y="152" width="296" height="170">
-        <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.65;color:#cbd5e1;">
-          Kraftshala MLP7
-        </div>
-      </foreignObject>
-      <line x1="24" y1="364" x2="320" y2="364" stroke="#567394" stroke-opacity="0.28"/>
-      <text x="24" y="396" class="mono" font-size="11" fill="#64748b" letter-spacing="1.5">CATEGORY</text>
-      <text x="24" y="422" class="mono" font-size="13" font-weight="600" fill="#e2e8f0">Media Plan</text>
-      <text x="320" y="396" text-anchor="end" class="mono" font-size="11" fill="#64748b" letter-spacing="1.5">OUTCOME</text>
-      <text x="320" y="422" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#247bff">₹4 Crore</text>
-    </g>
-    <g transform="translate(428, 188)" class="float-1">
-      <rect width="344" height="462" rx="18" fill="#0d1528" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.3"/>
-      <rect x="24" y="26" width="112" height="28" rx="7" fill="#22d3ee" fill-opacity="0.16"/>
-      <text x="80" y="45" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#22d3ee" letter-spacing="1.5">DIGITAL MAR…</text>
-      <text x="320" y="48" text-anchor="end" class="disp" font-size="30" font-weight="800" fill="#334155">02</text>
-      <text x="24" y="128" class="disp" font-size="34" font-weight="800" fill="#ffffff">The Souled Store St…</text>
-      <foreignObject x="24" y="152" width="296" height="170">
-        <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.65;color:#cbd5e1;">
-          Google &amp; Facebook Ads
-        </div>
-      </foreignObject>
-      <line x1="24" y1="364" x2="320" y2="364" stroke="#567394" stroke-opacity="0.28"/>
-      <text x="24" y="396" class="mono" font-size="11" fill="#64748b" letter-spacing="1.5">CATEGORY</text>
-      <text x="24" y="422" class="mono" font-size="13" font-weight="600" fill="#e2e8f0">Ad Strategy</text>
-      <text x="320" y="396" text-anchor="end" class="mono" font-size="11" fill="#64748b" letter-spacing="1.5">OUTCOME</text>
-      <text x="320" y="422" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#22d3ee">5 Copy Sets</text>
-    </g>
-    <g transform="translate(800, 188)" class="float-2">
-      <rect width="344" height="462" rx="18" fill="#0d1528" fill-opacity="0.9" stroke="#ff354f" stroke-opacity="0.45" stroke-width="1.3"/>
-      <rect x="24" y="26" width="112" height="28" rx="7" fill="#ff354f" fill-opacity="0.16"/>
-      <text x="80" y="45" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#ff354f" letter-spacing="1.5">AUDIENCE AN…</text>
-      <text x="320" y="48" text-anchor="end" class="disp" font-size="30" font-weight="800" fill="#334155">03</text>
-      <text x="24" y="128" class="disp" font-size="34" font-weight="800" fill="#ffffff">Stranger Things Sea…</text>
-      <foreignObject x="24" y="152" width="296" height="170">
-        <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.65;color:#cbd5e1;">
-          Content Marketing
-        </div>
-      </foreignObject>
-      <line x1="24" y1="364" x2="320" y2="364" stroke="#567394" stroke-opacity="0.28"/>
-      <text x="24" y="396" class="mono" font-size="11" fill="#64748b" letter-spacing="1.5">CATEGORY</text>
-      <text x="24" y="422" class="mono" font-size="13" font-weight="600" fill="#e2e8f0">Campaign Strate…</text>
-      <text x="320" y="396" text-anchor="end" class="mono" font-size="11" fill="#64748b" letter-spacing="1.5">OUTCOME</text>
-      <text x="320" y="422" text-anchor="end" class="mono" font-size="13" font-weight="600" fill="#ff354f">₹1 Crore</text>
-    </g>
-  <rect x="1" y="1" width="1198" height="718" rx="22" fill="none" stroke="url(#btBorder)" stroke-width="1.5"/>
+
+<defs>
+  <linearGradient id="btBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7"/>
+    <stop offset="100%" stop-color="#ff354f" stop-opacity="0.7"/>
+  </linearGradient>
+</defs>
+
+<rect width="1200" height="720" rx="22" fill="#070b16"/>
+
+<!-- HEADER -->
+<text x="56" y="62" font-family="monospace" font-size="13" fill="#ff354f" letter-spacing="3">04 / THINGS I'VE BUILT &amp; DELIVERED</text>
+<text x="56" y="124" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="1">SELECTED ACCOMPLISHMENTS</text>
+
+<!-- CARD 01 -->
+<g transform="translate(56,180)">
+<rect width="344" height="462" rx="18" fill="#0d1528" stroke="#247bff" stroke-opacity="0.65" stroke-width="1.3"/>
+<rect x="24" y="26" width="112" height="28" rx="7" fill="#247bff" fill-opacity="0.16"/>
+<text x="80" y="45" text-anchor="middle" font-family="monospace" font-size="11" fill="#247bff" letter-spacing="1">CAMPAIGN</text>
+<text x="320" y="48" text-anchor="end" font-size="30" font-weight="800" fill="#334155">01</text>
+<text x="24" y="128" font-size="28" font-weight="800" fill="#ffffff">McDonald's India</text>
+<text x="24" y="175" font-size="14" fill="#cbd5e1">Kraftshala MLP7</text>
+<line x1="24" y1="364" x2="320" y2="364" stroke="#567394" stroke-opacity="0.28"/>
+<text x="24" y="396" font-family="monospace" font-size="11" fill="#64748b" letter-spacing="1.5">CATEGORY</text>
+<text x="24" y="422" font-family="monospace" font-size="13" fill="#e2e8f0">Media Plan</text>
+<text x="320" y="396" text-anchor="end" font-family="monospace" font-size="11" fill="#64748b">OUTCOME</text>
+<text x="320" y="422" text-anchor="end" font-family="monospace" font-size="13" font-weight="600" fill="#247bff">₹4 Crore</text>
+</g>
+
+<!-- CARD 02 -->
+<g transform="translate(428,180)">
+<rect width="344" height="462" rx="18" fill="#0d1528" stroke="#22d3ee" stroke-opacity="0.65" stroke-width="1.3"/>
+<rect x="24" y="26" width="150" height="28" rx="7" fill="#22d3ee" fill-opacity="0.16"/>
+<text x="99" y="45" text-anchor="middle" font-family="monospace" font-size="11" fill="#22d3ee" letter-spacing="1">DIGITAL MARKETING</text>
+<text x="320" y="48" text-anchor="end" font-size="30" font-weight="800" fill="#334155">02</text>
+<text x="24" y="128" font-size="28" font-weight="800" fill="#ffffff">The Souled Store</text>
+<text x="24" y="175" font-size="14" fill="#cbd5e1">Google &amp; Facebook Ads</text>
+<line x1="24" y1="364" x2="320" y2="364" stroke="#567394" stroke-opacity="0.28"/>
+<text x="24" y="396" font-family="monospace" font-size="11" fill="#64748b" letter-spacing="1.5">CATEGORY</text>
+<text x="24" y="422" font-family="monospace" font-size="13" fill="#e2e8f0">Ad Strategy</text>
+<text x="320" y="396" text-anchor="end" font-family="monospace" font-size="11" fill="#64748b">OUTCOME</text>
+<text x="320" y="422" text-anchor="end" font-family="monospace" font-size="13" font-weight="600" fill="#22d3ee">5 Copy Sets</text>
+</g>
+
+<!-- CARD 03 -->
+<g transform="translate(800,180)">
+<rect width="344" height="462" rx="18" fill="#0d1528" stroke="#ff354f" stroke-opacity="0.65" stroke-width="1.3"/>
+<rect x="24" y="26" width="150" height="28" rx="7" fill="#ff354f" fill-opacity="0.16"/>
+<text x="99" y="45" text-anchor="middle" font-family="monospace" font-size="11" fill="#ff354f" letter-spacing="1">AUDIENCE ANALYSIS</text>
+<text x="320" y="48" text-anchor="end" font-size="30" font-weight="800" fill="#334155">03</text>
+<text x="24" y="128" font-size="28" font-weight="800" fill="#ffffff">Stranger Things</text>
+<text x="24" y="175" font-size="14" fill="#cbd5e1">Content Marketing</text>
+<line x1="24" y1="364" x2="320" y2="364" stroke="#567394" stroke-opacity="0.28"/>
+<text x="24" y="396" font-family="monospace" font-size="11" fill="#64748b" letter-spacing="1.5">CATEGORY</text>
+<text x="24" y="422" font-family="monospace" font-size="13" fill="#e2e8f0">Campaign Strategy</text>
+<text x="320" y="396" text-anchor="end" font-family="monospace" font-size="11" fill="#64748b">OUTCOME</text>
+<text x="320" y="422" text-anchor="end" font-family="monospace" font-size="13" font-weight="600" fill="#ff354f">₹1 Crore</text>
+</g>
+
+<!-- BORDER -->
+<rect x="1" y="1" width="1198" height="718" rx="22" fill="none" stroke="url(#btBorder)" stroke-width="1.5"/>
+
 </svg>
